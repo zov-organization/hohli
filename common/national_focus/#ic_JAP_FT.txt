@@ -494,9 +494,9 @@ focus_tree = {
 		id = lessons_china_war
 		#icon = 
 
-		available = {
-			has_completed_focus = 
-		}
+		#available = {
+		#	has_completed_focus = 
+		#}
 
 		prerequisite = { focus = lessons_korea_and_manchuka_war }
 		relative_position_id = lessons_korea_and_manchuka_war

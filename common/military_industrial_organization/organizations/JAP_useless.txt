@@ -206,3 +206,25 @@ JAP_nippon_sharyo_organization = {
 
 	available = { hidden_trigger = { always = no } }
 }
+
+JAP_hitachi_arms_department_organization = {
+	include = generic_medium_tank_organization
+	icon = GFX_idea_vickers_armstrong_eng
+	
+	allowed = {	hidden_trigger = { always = no } }
+
+	visible = { hidden_trigger = { always = no } }
+
+	available = { hidden_trigger = { always = no } }
+}
+
+JAP_harland_wolff_organization = {
+	include = generic_medium_tank_organization
+	icon = GFX_idea_vickers_armstrong_eng
+	
+	allowed = {	hidden_trigger = { always = no } }
+
+	visible = { hidden_trigger = { always = no } }
+
+	available = { hidden_trigger = { always = no } }
+}
