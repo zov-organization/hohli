@@ -18,5 +18,340 @@ ideas = {
 			}
 		}
 
+		ic_JAP_commonwealth_minor_debuff = {
+			name = ic_JAP_commonwealth_minor_debuff
+
+			removal_cost = -1
+
+			# picture = 
+
+			allowed = {
+				always = no
+			}
+			
+			modifier = {
+				cic_to_overlord_factor = 1
+				mic_to_overlord_factor = 1
+				#autonomy_manpower_share = 0.1
+			}
+		}
+
 	}
+
+	industrial_concern = {
+		
+		#The Big 4 Zaibatsu on Top
+		sumitomo = {
+						
+			allowed = {
+				original_tag = JAP
+			}
+
+			available = {
+				has_completed_focus = JAP_approach_sumitomo
+			}
+						
+			research_bonus = {
+				excavation_tech = 0.05
+				cat_production = 0.05
+			}
+
+			ai_will_do = {
+				base = 1
+				modifier = {
+					factor = 15
+					has_active_mission = JAP_zaibatsu_faction_demands_industrial_company_employment
+				}
+			}
+			
+			traits = { mining_zaibatsu }
+		}
+
+		mitsubishi_civilian = {
+
+			picture = mitsubishi
+						
+			allowed = {
+				original_tag = JAP
+			}
+
+			available = {
+				has_completed_focus = JAP_approach_mitsubishi
+			}
+						
+			research_bonus = {
+			}
+
+			ai_will_do = {
+				base = 1
+				modifier = {
+					factor = 15
+					has_active_mission = JAP_zaibatsu_faction_demands_industrial_company_employment
+				}
+			}
+			
+			traits = { armament_zaibatsu }
+		}
+
+		mitsui_bank = { 
+
+			picture = JAP_mitsui
+
+			allowed = {
+				original_tag = JAP
+			}
+
+			visible = {
+				
+			}
+
+			available = {
+				has_completed_focus = JAP_approach_mitsui
+			}
+
+			research_bonus = {	
+				electronics = 0.05
+				industry = 0.1
+			}
+
+			ai_will_do = {
+				base = 0.5
+				modifier = {
+					factor = 15
+					has_active_mission = JAP_zaibatsu_faction_demands_industrial_company_employment
+				}
+			}
+		
+			traits = { industrial_conglomerate } 
+
+			modifier = {
+				
+			}
+		}
+
+		yasuda_zaibatsu = { 
+
+			picture = JAP_yasuda_zaibatsu
+
+			allowed = {
+				original_tag = JAP
+			}
+
+			visible = {
+				
+			}
+
+			available = {
+				has_completed_focus = JAP_approach_yasuda
+			}
+
+			research_bonus = {
+			}
+
+			ai_will_do = {
+				base = 0.5
+				modifier = {
+					factor = 15
+					has_active_mission = JAP_zaibatsu_faction_demands_industrial_company_employment
+				}
+			}
+		
+			traits = { zaibatsu_bank } 
+
+			modifier = {
+				political_power_factor = -0.1
+				consumer_goods_factor = -0.2
+			}
+		}
+
+		kawasaki = {
+			
+			allowed = {
+				original_tag = JAP
+			}
+			
+			research_bonus = {
+				industry = 0.15
+			}
+
+			ai_will_do = {
+				base = 2
+			}
+			
+			traits = { industrial_concern }
+		}
+
+		JAP_idemitsu_kosan = {
+						
+			picture = JAP_idemitsu_kosan
+			
+			allowed = {
+				original_tag = JAP
+			}
+						
+			research_bonus = {
+				industry = 0.05
+				synth_resources = 0.1
+			}
+
+			ai_will_do = {
+				base = 1
+			}
+			
+			traits = { refinery_concern }
+		}
+
+		hitachi_civilian = {
+
+			picture = JAP_hitachi
+			
+			allowed = {
+				original_tag = JAP
+			}
+			
+			research_bonus = {
+				electronics = 0.15
+				excavation_tech = 0.05
+			}
+
+			ai_will_do = {
+				base = 2
+			}
+			
+			traits = { electronics_concern }
+		}
+
+		imperial_japanese_airways = { 
+
+			picture = JAP_imperial_airways
+
+			allowed = {
+				original_tag = JAP	
+			}
+
+			visible = {
+				
+			}
+
+			available = {
+				has_completed_focus = JAP_establish_showa_aircraft_idnsutry
+			}
+
+			research_bonus = {
+				air_equipment = 0.05
+			}
+
+			ai_will_do = {
+				base = 1
+			}
+		
+			traits = { civilian_airway_company } 
+
+			modifier = {
+			}
+		}
+
+		tetsudou_shou = { 
+
+			picture = JAP_tetsudo_sho
+
+			allowed = {
+				original_tag = JAP
+			}
+
+			available = {
+
+			}
+
+			visible = {
+				
+			}
+
+			research_bonus = {
+			}
+
+			ai_will_do = {
+				base = 2
+			}
+		
+			traits = { railway_company } 
+
+			modifier = {
+			}
+		}
+
+		oriental_development_company = { 
+
+			picture = JAP_oriental_development_company
+
+			allowed = {
+				original_tag = JAP
+			}
+
+			visible = {
+				NOT = {
+					has_completed_focus = JAP_upgrade_the_oriental_development_company
+				}
+			}
+
+			available = {
+				has_completed_focus = JAP_ministry_of_colonial_affairs
+			}
+
+			research_bonus = {
+			}
+
+			ai_will_do = {
+				base = 1
+			}
+		
+			traits = { colonial_investments_company } 
+
+			modifier = {
+				non_core_manpower = 0.01
+				local_resources_factor = 0.05
+				resistance_target = -0.05
+				production_speed_infrastructure_factor = 0.05
+			}
+		}
+
+		oriental_development_company_upgraded = { 
+
+			name = oriental_development_company
+
+			picture = JAP_oriental_development_company
+
+			allowed = {
+				original_tag = JAP
+			}
+
+			visible = {
+				has_completed_focus = JAP_upgrade_the_oriental_development_company
+			}
+
+			available = {
+				has_completed_focus = JAP_upgrade_the_oriental_development_company
+			}
+
+			research_bonus = {
+			}
+
+			ai_will_do = {
+				base = 1
+			}
+		
+			traits = { colonial_investments_company } 
+
+			modifier = {
+				non_core_manpower = 0.02
+				local_resources_factor = 0.1
+				resistance_target = -0.1
+				production_speed_infrastructure_factor = 0.2
+				consumer_goods_factor = -0.05
+			}
+		}
+    }
+
+
 }
+
